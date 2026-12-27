@@ -1,0 +1,38 @@
+{
+  "name": "reviewpulse-mcp",
+  "version": "1.0.0",
+  "description": "ReviewPulse MCP by Mawlii Digital finds iOS apps and ranks complaints from public 1 and 2 star App Store reviews, with severity scores, verbatim quotes, and competitor comparisons.",
+  "author": {
+    "name": "J.A. Miller / Mawlii Digital",
+    "email": "contact@mawlii.com",
+    "url": "https://github.com/JAMiller-Mawlii"
+  },
+  "homepage": "https://reviewpulse-mcp.mawlii.workers.dev/",
+  "repository": "https://github.com/JAMiller-Mawlii/reviewpulse-mcp-plugin",
+  "license": "MIT",
+  "keywords": [
+    "reviewpulse",
+    "reviewpulse-mcp",
+    "reviewpulse mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
