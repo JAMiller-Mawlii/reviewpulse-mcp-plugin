@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="ReviewPulse MCP by Mawlii Digital" width="100%"></p>p>
+<p align="center"><img src="assets/banner.svg" alt="ReviewPulse MCP by Mawlii Digital" width="100%"></p>
 
 # ReviewPulse MCP
 
@@ -42,29 +42,3 @@ Maintained by J.A. Miller / Mawlii Digital. Contact: [contact@mawlii.com](mailto
 ## License
 
 [MIT](LICENSE), copyright 2026 J.A. Miller / Mawlii Digital.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
