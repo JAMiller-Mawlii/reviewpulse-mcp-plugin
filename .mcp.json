@@ -3,4 +3,6 @@
     "reviewpulse-mcp": {
       "type": "http",
       "url": "https://reviewpulse-mcp.mawlii.workers.dev/mcp"
-    
+    }
+  }
+}
